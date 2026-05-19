@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ほのか のポートフォリオサイト" />
+  <title>ほのか | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n-jp="メインコンテンツへ" data-i18n-en="Skip to main content">メインコンテンツへ</a>
+
+  <!-- Night sky canvas -->
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <!-- Header -->
+  <header class="header" role="banner">
+    <nav class="nav" aria-label="メインナビゲーション">
+      <a href="#hero" class="nav-logo">✦ honoka</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about"   data-i18n-jp="About"      data-i18n-en="About">About</a></li>
+        <li><a href="#skills"  data-i18n-jp="Skills"     data-i18n-en="Skills">Skills</a></li>
+        <li><a href="#projects"data-i18n-jp="Projects"   data-i18n-en="Projects">Projects</a></li>
+        <li><a href="#experience" data-i18n-jp="経歴"    data-i18n-en="Experience">経歴</a></li>
+        <li><a href="#contact" data-i18n-jp="Contact"    data-i18n-en="Contact">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" aria-label="言語切り替え">EN</button>
+        <button id="theme-toggle" class="ctrl-btn" aria-label="テーマ切り替え">
+          <span class="icon-sun" aria-hidden="true">☀️</span>
+          <span class="icon-moon" aria-hidden="true">🌙</span>
+        </button>
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav-links-mobile">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <ul class="nav-links-mobile" id="nav-links-mobile" role="list" hidden>
+      <li><a href="#about"      data-i18n-jp="About"      data-i18n-en="About">About</a></li>
+      <li><a href="#skills"     data-i18n-jp="Skills"     data-i18n-en="Skills">Skills</a></li>
+      <li><a href="#projects"   data-i18n-jp="Projects"   data-i18n-en="Projects">Projects</a></li>
+      <li><a href="#experience" data-i18n-jp="経歴"       data-i18n-en="Experience">経歴</a></li>
+      <li><a href="#contact"    data-i18n-jp="Contact"    data-i18n-en="Contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="hero" class="hero" aria-labelledby="hero-name">
+      <div class="hero-blob hero-blob--1" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob--2" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob--3" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="hero-badge" data-i18n-jp="✦ ようこそ" data-i18n-en="✦ Welcome">✦ ようこそ</p>
+        <h1 id="hero-name" class="hero-name">
+          <span data-i18n-jp="ほのか" data-i18n-en="Honoka">ほのか</span>
+        </h1>
+        <p class="hero-catch" data-i18n-jp="経済学部 会計ファイナンス学科 3年" data-i18n-en="3rd-year student, Department of Accounting and Finance, Faculty of Economics">経済学部 会計ファイナンス学科 3年</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" data-i18n-jp="作品を見る" data-i18n-en="View Projects">作品を見る</a>
+          <a href="#contact"  class="btn btn-outline" data-i18n-jp="連絡する"   data-i18n-en="Contact Me">連絡する</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section reveal" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading" class="section-title" data-i18n-jp="About" data-i18n-en="About">About</h2>
+        <div class="about-card card">
+          <p data-i18n-jp="経済学部 会計ファイナンス学科 3年のほのかです。大学2年生の夏に日商簿記2級を取得しました。金融の職種に興味を持っています。現在は英語の学習に力を入れています。プログラミングにも興味があり、学習を深めたいと考えています。" data-i18n-en="I'm Honoka, a 3rd-year student in the Department of Accounting and Finance, Faculty of Economics. I obtained the Nissho Bookkeeping Level 2 certification in the summer of my sophomore year. I am interested in finance-related careers, currently focusing on improving my English, and eager to deepen my knowledge of programming.">経済学部 会計ファイナンス学科 3年のほのかです。大学2年生の夏に日商簿記2級を取得しました。金融の職種に興味を持っています。現在は英語の学習に力を入れています。プログラミングにも興味があり、学習を深めたいと考えています。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section reveal" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading" class="section-title" data-i18n-jp="Skills" data-i18n-en="Skills">Skills</h2>
+        <div class="skills-grid">
+          <div class="card skills-card">
+            <h3 class="skills-cat" data-i18n-jp="✦ 言語" data-i18n-en="✦ Languages">✦ 言語</h3>
+            <div class="badges" role="list">
+              <span class="badge badge-lang" role="listitem">Python（勉強中）</span>
+              <span class="badge badge-lang" role="listitem">HTML / CSS（勉強中）</span>
+              <span class="badge badge-lang" role="listitem">JavaScript（勉強中）</span>
+            </div>
+          </div>
+          <div class="card skills-card">
+            <h3 class="skills-cat" data-i18n-jp="✦ ツール・FW" data-i18n-en="✦ Tools & FW">✦ ツール・FW</h3>
+            <div class="badges" role="list">
+              <span class="badge badge-tool" role="listitem">Excel</span>
+              <span class="badge badge-tool" role="listitem">Word</span>
+              <span class="badge badge-tool" role="listitem">PowerPoint</span>
+            </div>
+          </div>
+          <div class="card skills-card">
+            <h3 class="skills-cat" data-i18n-jp="✦ その他" data-i18n-en="✦ Other">✦ その他</h3>
+            <div class="badges" role="list">
+              <span class="badge badge-other" role="listitem">日商簿記2級</span>
+              <span class="badge badge-other" role="listitem">ミクロ経済学</span>
+              <span class="badge badge-other" role="listitem">英語（学習中）</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section reveal" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section-title" data-i18n-jp="Projects" data-i18n-en="Projects">Projects</h2>
+        <div class="projects-grid">
+
+          <article class="card project-card">
+            <h3 class="project-title" data-i18n-jp="準備中" data-i18n-en="Coming Soon">準備中</h3>
+            <p class="project-desc" data-i18n-jp="プロジェクトは今後追加予定です。お楽しみに！" data-i18n-en="Projects will be added soon. Stay tuned!">プロジェクトは今後追加予定です。お楽しみに！</p>
+            <div class="badges" role="list">
+              <span class="badge badge-tech" role="listitem">TBD</span>
+            </div>
+            <div class="project-links">
+              <span class="btn btn-sm btn-outline" style="opacity:0.4;cursor:default;">GitHub</span>
+              <span class="btn btn-sm btn-primary" style="opacity:0.4;cursor:default;">Live</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section reveal" aria-labelledby="exp-heading">
+      <div class="container">
+        <h2 id="exp-heading" class="section-title" data-i18n-jp="経歴" data-i18n-en="Experience">経歴</h2>
+        <ol class="timeline" role="list">
+          <li class="timeline-item">
+            <span class="timeline-year">2024</span>
+            <div class="timeline-body card">
+              <p class="timeline-role" data-i18n-jp="経済学部 入学" data-i18n-en="Enrolled in Faculty of Economics">経済学部 入学</p>
+              <p class="timeline-org">名古屋市立大学</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">2025</span>
+            <div class="timeline-body card">
+              <p class="timeline-role" data-i18n-jp="会計ファイナンス学科 所属" data-i18n-en="Joined Department of Accounting and Finance">会計ファイナンス学科 所属</p>
+              <p class="timeline-org">名古屋市立大学</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section reveal" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+        <h2 id="contact-heading" class="section-title" data-i18n-jp="Contact" data-i18n-en="Contact">Contact</h2>
+        <p class="contact-sub" data-i18n-jp="お気軽にご連絡ください！" data-i18n-en="Feel free to reach out anytime!">お気軽にご連絡ください！</p>
+        <div class="contact-links">
+          <a href="https://github.com/honoka-takeuchi-0106" class="btn btn-outline contact-btn" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </a>
+          <a href="mailto:c243158@ed.nagoya-cu.ac.jp" class="btn btn-outline contact-btn" aria-label="Email">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            Email
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <p>© <span id="year"></span> ほのか ·
+      <a href="https://github.com/honoka-takeuchi-0106/honoka-takeuchi-0106.github.io" target="_blank" rel="noopener" data-i18n-jp="ソースコード" data-i18n-en="Source Code">ソースコード</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
